@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "6910d1a74ad4efcee6b1d45e"
+  },
+  "name": "test",
+  "email": "usffd@test.com",
+  "password": "1234",
+  "createdAt": {
+    "$date": "2025-11-09T17:38:47.569Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-09T17:38:47.569Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6910d22a4ad4efcee6b1d461"
+  },
+  "name": "demo",
+  "email": "demo@gmail.com",
+  "password": "1234",
+  "createdAt": {
+    "$date": "2025-11-09T17:40:58.464Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-09T17:40:58.464Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6910d60a4ad4efcee6b1d468"
+  },
+  "name": "demo1",
+  "email": "demo1@gmail.com",
+  "password": "12345",
+  "createdAt": {
+    "$date": "2025-11-09T17:57:30.160Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-09T17:57:30.160Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6910dbc84ad4efcee6b1d472"
+  },
+  "name": "munta",
+  "email": "munta@gmail.com",
+  "password": "12345",
+  "createdAt": {
+    "$date": "2025-11-09T18:22:00.379Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-09T18:22:00.379Z"
+  },
+  "__v": 0
+}]

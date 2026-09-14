@@ -1,0 +1,943 @@
+/* Complete Recommendation.css */
+.rec-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 90px 20px 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+  min-height: 100vh;
+}
+
+/* Header Styling */
+.rec-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.rec-title {
+  color: #056458;
+  margin-bottom: 15px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #056458, #47e7e7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  font-size: 2.8rem;
+  font-family: 'Roboto', sans-serif;
+}
+
+.rec-title i {
+  background: linear-gradient(135deg, #056458, #47e7e7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 2.5rem;
+  margin: 0 10px;
+}
+
+.rec-subtitle {
+  font-size: 1.3rem;
+  color: #4a5568;
+  margin-bottom: 50px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.rec-subtitle i {
+  color: #f9c74f;
+  margin: 0 5px;
+}
+
+/* Section Styling */
+.rec-section {
+  margin-bottom: 70px;
+  position: relative;
+}
+
+.section-headers {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.rec-section-title {
+  font-size: 1.8rem;
+  color: #056458;
+  margin-bottom: 15px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.rec-section-title i {
+  color: #47e7e7;
+  font-size: 1.8rem;
+  background: linear-gradient(135deg, #056458, #47e7e7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: #718096;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.section-subtitle i {
+  color: #f9c74f;
+  margin-right: 8px;
+}
+
+/* Card Container */
+.rec-card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 35px;
+  margin-top: 40px;
+}
+
+/* Card Styling */
+.rec-card {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.rec-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+}
+
+/* Premium Card Styling */
+.premium-card {
+  background: linear-gradient(135deg, #ffffff, #fff9e6);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+}
+
+.premium-card::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(135deg, #ffd700, #ff8c00, #ffd700);
+  border-radius: 20px;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.premium-card:hover::before {
+  opacity: 1;
+}
+
+.luxury-hotel-card {
+  background: linear-gradient(135deg, #ffffff, #f0f8ff);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.destination-card {
+  background: linear-gradient(135deg, #ffffff, #f0fff4);
+}
+
+.experience-card {
+  background: linear-gradient(135deg, #ffffff, #fff0f0);
+}
+
+/* Card Image Section */
+.card-images {
+  position: relative;
+  height: 240px;
+  overflow: hidden;
+}
+
+.rec-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.rec-card:hover .rec-card-img {
+  transform: scale(1.1);
+}
+
+/* Card Badges */
+.card-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #80363c, #ff6b6b);
+  color: white;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 12px rgba(230, 57, 70, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.premium-badge {
+  background: linear-gradient(135deg, #ffd700, #ff8c00);
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.4);
+}
+
+.exclusive-badge {
+  background: linear-gradient(135deg, #9b59b6, #e74c3c);
+  box-shadow: 0 4px 12px rgba(155, 89, 182, 0.4);
+}
+
+.rating-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #f4a261, #ff9f1c);
+  color: white;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(244, 162, 97, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.premium-rating {
+  background: linear-gradient(135deg, #ffd700, #ffa500);
+  font-size: 1rem;
+}
+
+.best-time-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #2a9d8f, #34c9c9);
+  color: white;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(42, 157, 143, 0.3);
+}
+
+/* Card Content */
+.card-contents {
+  padding: 30px;
+}
+
+.rec-card-title {
+  font-size: 1.5rem;
+  color: #056458;
+  margin-bottom: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+  min-height: auto;
+}
+
+/* Card Meta Information */
+.card-meta {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 20px;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+.card-meta span {
+  background: linear-gradient(135deg, #e8f4f3, #d1e9e6);
+  color: #056458;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid rgba(5, 100, 88, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card-meta i {
+  color: #47e7e7;
+  font-size: 1.1rem;
+  margin-right: 5px;
+}
+
+/* Highlights Tags */
+.highlights-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.highlight-tag {
+  background: linear-gradient(135deg, #e8f4f3, #d1e9e6);
+  color: #056458;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid rgba(5, 100, 88, 0.1);
+  transition: all 0.3s ease;
+}
+
+.highlight-tag i {
+  margin-right: 5px;
+  font-size: 0.8rem;
+}
+
+.highlight-tag:hover {
+  background: linear-gradient(135deg, #d1e9e6, #b8dfdb);
+  transform: translateY(-2px);
+}
+
+.premium-tag {
+  background: linear-gradient(135deg, #fff9e6, #ffefc0);
+  color: #d4a000;
+  border-color: rgba(212, 160, 0, 0.2);
+}
+
+.exclusive-tag {
+  background: linear-gradient(135deg, #f3e5f5, #e1bee7);
+  color: #9b59b6;
+}
+
+/* Includes Section */
+.includes-section {
+  margin-bottom: 20px;
+  padding: 15px;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  border-radius: 15px;
+}
+
+.includes-section small {
+  display: block;
+  margin-bottom: 10px;
+  color: #056458;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.includes-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.include-tag {
+  background: white;
+  color: #056458;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid rgba(5, 100, 88, 0.2);
+}
+
+.include-tag i {
+  margin-right: 4px;
+  font-size: 0.7rem;
+}
+
+.premium-include {
+  background: linear-gradient(135deg, #ffd700, #ffed4a);
+  color: #856404;
+}
+
+/* Hotel Features */
+.hotel-features {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.feature {
+  background: linear-gradient(135deg, #e8f4f3, #d1e9e6);
+  color: #056458;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid rgba(5, 100, 88, 0.1);
+  transition: all 0.3s ease;
+}
+
+.feature i {
+  color: #47e7e7;
+  margin-right: 5px;
+}
+
+.premium-features {
+  gap: 15px;
+}
+
+.premium-feature {
+  background: linear-gradient(135deg, #fff9e6, #ffefc0);
+  color: #d4a000;
+}
+
+.premium-feature i {
+  color: #ffd700;
+}
+
+/* Description */
+.rec-card-desc {
+  color: #4a5568;
+  line-height: 1.7;
+  margin-bottom: 25px;
+  font-size: 0.95rem;
+  min-height: auto;
+}
+
+/* Place Highlights */
+.place-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.place-tag {
+  background: linear-gradient(135deg, #e8f4f3, #d1e9e6);
+  color: #056458;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid rgba(5, 100, 88, 0.1);
+  transition: all 0.3s ease;
+}
+
+.place-tag i {
+  color: #056458;
+  font-size: 0.8rem;
+  margin-right: 5px;
+}
+
+.premium-place-tag {
+  background: linear-gradient(135deg, #fff9e6, #ffefc0);
+  color: #d4a000;
+}
+
+/* Cost Information */
+.cost-info {
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.estimated-budget, .transport-cost {
+  margin: 8px 0;
+  font-size: 0.9rem;
+  color: #2d3748;
+}
+
+.estimated-budget i, .transport-cost i {
+  color: #056458;
+  margin-right: 8px;
+  width: 20px;
+}
+
+.premium-cost {
+  background: linear-gradient(135deg, #fff9e6, #ffefc0);
+  border: 1px solid rgba(212, 160, 0, 0.3);
+}
+
+.premium-cost i {
+  color: #ffd700;
+}
+
+/* Card Footer */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 25px;
+  border-top: 1px solid #e2e8f0;
+  gap: 15px;
+}
+
+.rec-card-price {
+  color: #0e0b0b;
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin: 0;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.rec-card-price i {
+  font-size: 1rem;
+  margin-right: 3px;
+}
+
+.premium-price {
+  font-size: 1.5rem;
+  color: #ff8c00;
+  text-shadow: 1px 1px 2px rgba(255, 140, 0, 0.2);
+}
+
+.price-section {
+  flex: 1;
+}
+
+/* .price-note {
+  font-size: 0.85rem;
+  color: #718096;
+  margin: 5px 0 0 0;
+}
+
+.price-note i {
+  margin-right: 3px;
+} */
+
+/* Buttons */
+.rec-card-btn {
+  background: linear-gradient(135deg, #056458, #47e7e7);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+  box-shadow: 0 6px 20px rgba(5, 100, 88, 0.25);
+}
+
+.rec-card-btn i {
+  font-size: 1rem;
+}
+
+.rec-card-btn:hover {
+  background: linear-gradient(135deg, #034a3f, #34c9c9);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(5, 100, 88, 0.35);
+}
+
+.premium-btn {
+  background: linear-gradient(135deg, #ffd700, #ff8c00);
+  box-shadow: 0 6px 20px rgba(255, 140, 0, 0.3);
+}
+
+.premium-btn:hover {
+  background: linear-gradient(135deg, #ffed4a, #ffa500);
+  box-shadow: 0 10px 25px rgba(255, 140, 0, 0.4);
+}
+
+.exclusive-btn {
+  background: linear-gradient(135deg, #9b59b6, #e74c3c);
+  box-shadow: 0 6px 20px rgba(155, 89, 182, 0.3);
+}
+
+.exclusive-btn:hover {
+  background: linear-gradient(135deg, #8e44ad, #c0392b);
+}
+
+.explore-btn {
+  background: linear-gradient(135deg, #056458, #47e7e7);
+  color: white;
+  border: none;
+  padding: 16px 32px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+  width: 100%;
+  box-shadow: 0 6px 20px rgba(5, 100, 88, 0.25);
+}
+
+.explore-btn i {
+  font-size: 1.1rem;
+}
+
+.explore-btn:hover {
+  background: linear-gradient(135deg, #034a3f, #34c9c9);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(5, 100, 88, 0.35);
+}
+
+.premium-explore-btn {
+  background: linear-gradient(135deg, #ffd700, #ff8c00);
+  box-shadow: 0 6px 20px rgba(255, 140, 0, 0.3);
+}
+
+.premium-explore-btn:hover {
+  background: linear-gradient(135deg, #ffed4a, #ffa500);
+}
+
+/* Why Choose Us Section */
+.why-section {
+  margin-top: 80px;
+  text-align: center;
+  padding: 50px 30px;
+  background: linear-gradient(135deg, #ffffff, #f7fafc);
+  border-radius: 25px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.premium-why-section {
+  background: linear-gradient(135deg, #fff9e6, #ffefc0);
+  border: 2px solid #ffd700;
+}
+
+.why-section h2 {
+  font-size: 2rem;
+  color: #056458;
+  margin-bottom: 50px;
+  font-weight: 800;
+  position: relative;
+  display: inline-block;
+}
+
+.why-section h2 i {
+  margin-right: 10px;
+  color: #ffd700;
+}
+
+.premium-why-section h2 {
+  color: #d4a000;
+}
+
+.why-section h2::after {
+  content: '';
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 5px;
+  background: linear-gradient(135deg, #056458, #47e7e7);
+  border-radius: 5px;
+}
+
+.premium-why-section h2::after {
+  background: linear-gradient(135deg, #ffd700, #ff8c00);
+}
+
+.why-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 35px;
+  margin-top: 30px;
+}
+
+.why-card {
+  padding: 40px 25px;
+  border-radius: 20px;
+  background: white;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.premium-why-card {
+  background: linear-gradient(135deg, #ffffff, #fff9e6);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.why-card:hover {
+  transform: translateY(-15px);
+  background: linear-gradient(135deg, #056458, #034a3f);
+  box-shadow: 0 20px 50px rgba(5, 100, 88, 0.3);
+}
+
+.premium-why-card:hover {
+  background: linear-gradient(135deg, #ffd700, #ff8c00);
+}
+
+.why-card:hover i,
+.why-card:hover h3,
+.why-card:hover p {
+  color: white;
+}
+
+.why-card i {
+  font-size: 3.5rem;
+  color: #056458;
+  margin-bottom: 25px;
+  transition: all 0.4s ease;
+}
+
+.premium-why-card i {
+  color: #ffd700;
+}
+
+.why-card h3 {
+  color: #2d3748;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  transition: all 0.4s ease;
+}
+
+.why-card p {
+  color: #4a5568;
+  line-height: 1.6;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.4s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .rec-page {
+    max-width: 100%;
+    padding: 80px 20px 40px;
+  }
+}
+
+@media (max-width: 992px) {
+  .rec-title {
+    font-size: 2.5rem;
+  }
+
+  .rec-section-title {
+    font-size: 1.8rem;
+  }
+
+  .rec-card-container {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+  }
+
+  .why-cards {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .rec-page {
+    padding: 70px 15px 30px;
+  }
+
+  .rec-title {
+    font-size: 2.2rem;
+  }
+
+  .rec-subtitle {
+    font-size: 1.1rem;
+    padding: 0 10px;
+  }
+
+  .rec-section {
+    margin-bottom: 50px;
+  }
+
+  .rec-section-title {
+    font-size: 1.6rem;
+  }
+
+  .rec-card-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .card-images {
+    height: 220px;
+  }
+
+  .card-contents {
+    padding: 25px;
+  }
+
+  .card-footer {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .rec-card-btn,
+  .explore-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .why-section {
+    padding: 40px 20px;
+    margin-top: 60px;
+  }
+
+  .why-section h2 {
+    font-size: 2rem;
+  }
+
+  .why-cards {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .why-card {
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .rec-page {
+    padding: 60px 10px 20px;
+  }
+
+  .rec-title {
+    font-size: 1.8rem;
+  }
+
+  .rec-subtitle {
+    font-size: 1rem;
+  }
+
+  .rec-section-title {
+    font-size: 1.4rem;
+  }
+
+  .card-images {
+    height: 200px;
+  }
+
+  .rec-card-title {
+    font-size: 1.3rem;
+  }
+
+  .rec-card-price {
+    font-size: 1.4rem;
+  }
+
+  .premium-price {
+    font-size: 1.3rem;
+  }
+
+  .card-meta {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hotel-features {
+    justify-content: center;
+  }
+
+  .why-section h2 {
+    font-size: 1.6rem;
+  }
+
+  .why-card i {
+    font-size: 2.5rem;
+  }
+
+  .why-card h3 {
+    font-size: 1.3rem;
+  }
+}
+
+/* Animation Effects */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rec-section {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.rec-card {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+/* Smooth Scrolling */
+.rec-page {
+  scroll-behavior: smooth;
+}
+
+/* Loading State */
+.rec-card.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .rec-page {
+    background: white;
+    padding: 20px;
+  }
+
+  .rec-card-btn,
+  .explore-btn,
+  .why-section {
+    display: none;
+  }
+
+  .rec-card {
+    break-inside: avoid;
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #056458, #47e7e7);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #034a3f, #34c9c9);
+}

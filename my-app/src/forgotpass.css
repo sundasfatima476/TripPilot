@@ -1,0 +1,423 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&display=swap');
+
+/* ForgotPassword.css */
+.forgot-password-container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #056458 0%, #47e7e7 100%);
+  padding: 20px;
+  font-family: 'Roboto', sans-serif;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.logo {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 50px;
+  height: 50px;
+  background-image: url('./images/logo3.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 1000;
+  border-radius: 8px;
+  padding: 5px;
+}
+
+.left-image {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+  width: 60%;
+  height: 70%;
+  background-image: url('./images/forgotpic.jpg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  /* z-index: 1000; */
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.forgot-password-card {
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 450px;
+  animation: fadeIn 0.3s ease;
+  margin-right: 50px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.forgot-password-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.forgot-password-header h2 {
+  color: #ffffff;
+  margin-bottom: 15px;
+  font-weight: 600;
+  font-size: 28px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.forgot-password-header p {
+  color: #e0e0e0;
+  font-size: 15px;
+  line-height: 1.5;
+  font-family: 'Roboto', sans-serif;
+}
+
+.forgot-password-form {
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 14px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.3s;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #47e7e7;
+  box-shadow: 0 0 0 3px rgba(71, 231, 231, 0.2);
+  background: #ffffff;
+}
+
+.form-group small {
+  display: block;
+  margin-top: 5px;
+  color: #b0b0b0;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #056458 0%, #47e7e7 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-family: 'Roboto', sans-serif;
+  margin-top: 10px;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #03483e 0%, #3cd6d6 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(5, 100, 88, 0.4);
+}
+
+.submit-btn:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Message Styles */
+.message {
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'Roboto', sans-serif;
+  border-left: 4px solid;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.message.success {
+  background: rgba(232, 249, 248, 0.9);
+  color: #056458;
+  border-left-color: #47e7e7;
+}
+
+.message.error {
+  background: rgba(255, 235, 235, 0.9);
+  color: #d32f2f;
+  border-left-color: #f44336;
+}
+
+/* Resend OTP Section */
+.resend-otp {
+  text-align: center;
+  margin-top: 20px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+}
+
+.resend-otp p {
+  color: #e0e0e0;
+  margin: 0;
+  font-size: 14px;
+}
+
+.resend-otp button {
+  background: none;
+  border: none;
+  color: #47e7e7;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 5px;
+  text-decoration: underline;
+  transition: color 0.3s;
+  font-size: 14px;
+}
+
+.resend-otp button:hover:not(:disabled) {
+  color: #3cd6d6;
+}
+
+.resend-otp button:disabled {
+  color: #888;
+  cursor: not-allowed;
+  text-decoration: none;
+}
+
+.back-to-login {
+  text-align: center;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.back-to-login a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  transition: color 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.back-to-login a:hover {
+  color: #47e7e7;
+  text-decoration: underline;
+}
+
+/* Step Indicator */
+.step-indicator {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  gap: 10px;
+}
+
+.step {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.step.active {
+  background: #47e7e7;
+  color: #000;
+}
+
+.step.completed {
+  background: #056458;
+  color: #fff;
+}
+
+.step.pending {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Password strength indicator */
+.password-strength {
+  margin-top: 5px;
+  height: 4px;
+  border-radius: 2px;
+  background: #e0e0e0;
+  overflow: hidden;
+}
+
+.strength-bar {
+  height: 100%;
+  transition: all 0.3s;
+}
+
+.strength-weak {
+  background: #f44336;
+  width: 33%;
+}
+
+.strength-medium {
+  background: #ff9800;
+  width: 66%;
+}
+
+.strength-strong {
+  background: #4caf50;
+  width: 100%;
+}
+
+/* OTP Input specific styles */
+.otp-input {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.otp-input::placeholder {
+  letter-spacing: normal;
+  font-weight: normal;
+}
+
+/* Loading animation */
+.loading-dots {
+  display: inline-block;
+}
+
+.loading-dots::after {
+  content: '...';
+  animation: dots 1.5s steps(4, end) infinite;
+}
+
+@keyframes dots {
+  0%, 20% { content: ''; }
+  40% { content: '.'; }
+  60% { content: '..'; }
+  80%, 100% { content: '...'; }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .forgot-password-container {
+    justify-content: center;
+    padding: 10px;
+  }
+  
+  .forgot-password-card {
+    margin-right: 0;
+    padding: 30px 25px;
+    max-width: 400px;
+  }
+  
+  .left-image {
+    display: none;
+  }
+  
+  .logo {
+    top: 15px;
+    left: 15px;
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .forgot-password-card {
+    padding: 25px 20px;
+  }
+  
+  .forgot-password-header h2 {
+    font-size: 24px;
+  }
+  
+  .forgot-password-header p {
+    font-size: 14px;
+  }
+  
+  .form-group input {
+    padding: 12px 14px;
+    font-size: 15px;
+  }
+  
+  .submit-btn {
+    padding: 12px;
+    font-size: 15px;
+  }
+}
+
+/* Success state animations */
+@keyframes successPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.success-pulse {
+  animation: successPulse 0.6s ease-in-out;
+}
+
+/* Focus states for accessibility */
+.form-group input:focus-visible {
+  outline: 2px solid #47e7e7;
+  outline-offset: 2px;
+}
+
+.submit-btn:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}

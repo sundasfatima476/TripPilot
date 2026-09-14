@@ -1,0 +1,108 @@
+/* PayoutManagement.css */
+
+.payout-container {
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    margin: 20px;
+    font-family: var(--font-dashboard, 'Poppins', sans-serif);
+}
+
+.payout-container h2 {
+    color: var(--color-primary);
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    border-bottom: 2px solid var(--color-primary-xlight);
+    padding-bottom: 10px;
+}
+
+.payout-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: white;
+}
+
+.payout-table th {
+    background-color: var(--color-primary-light);
+    color: black;
+    text-align: left;
+    padding: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+.payout-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    color: var(--color-dark);
+    font-size: 0.95rem;
+}
+
+.payout-table tr:hover {
+    background-color: var(--color-gray-100);
+}
+
+/* Specific Column Styling */
+.payout-table td strong {
+    color: var(--color-success-dark);
+    font-size: 1.05rem;
+}
+
+/* Button Styling */
+.release-btn {
+    background: var(--gradient-booking-btn);
+    color: black;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 168, 150, 0.3);
+}
+
+.release-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 168, 150, 0.4);
+    filter: brightness(1.1);
+}
+
+/* Status Done Styling */
+.status-done {
+    color: var(--color-primary-light);
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.status-done::before {
+    content: '✔';
+    background: var(--color-primary-xlight);
+    color: var(--color-primary-light);
+    width: 20px;
+    height: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .payout-container {
+        padding: 1rem;
+        margin: 10px;
+        overflow-x: auto;
+    }
+    
+    .payout-table th, .payout-table td {
+        padding: 10px;
+        font-size: 0.8rem;
+    }
+}

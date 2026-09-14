@@ -1,0 +1,555 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.pakistani-cities-container {
+  font-family: 'Poppins', sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  color: #333;
+}
+
+/* Header */
+.cities-header {
+  text-align: center;
+  margin: 50px 0 40px;
+}
+
+.cities-header h2 {
+color: #056458;
+  margin-bottom: 15px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #056458, #47e7e7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  font-size: 2.8rem;
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+}
+
+.cities-header p {
+  font-size: 1.1rem;
+  color: #5a6d6d;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* City Details */
+.city-details-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 60px;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.city-image-section {
+  position: relative;
+}
+
+.city-image-wrapper {
+  position: relative;
+  height: 400px;
+  overflow: hidden;
+}
+
+.city-main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.city-image-wrapper:hover .city-main-image {
+  transform: scale(1.05);
+}
+
+.city-image-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  color: white;
+  padding: 30px;
+}
+
+.city-image-overlay h2 {
+  font-size: 2.2rem;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.city-image-overlay p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.city-quick-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+  background: #f8f9fa;
+}
+
+.info-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.info-icon {
+  font-size: 1.8rem;
+}
+
+.info-card h4 {
+  color: #004d4d;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+.info-card p {
+  color: #5a6d6d;
+  font-weight: 500;
+}
+
+.city-info-section {
+  padding: 30px;
+}
+
+.city-name {
+  font-size: 2rem;
+  color: #003f3f;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.city-title {
+  font-size: 1.3rem;
+  color: #00a896;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.city-description {
+  color: #5a6d6d;
+  line-height: 1.7;
+  margin-bottom: 30px;
+  font-size: 1.05rem;
+}
+
+.city-highlights {
+  margin-bottom: 30px;
+}
+
+.city-highlights h4 {
+  font-size: 1.3rem;
+  color: #004d4d;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.city-highlights ul {
+  list-style: none;
+  padding: 0;
+}
+
+.city-highlights li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+  color: #5a6d6d;
+  line-height: 1.5;
+}
+
+.city-travel-tips {
+  margin-bottom: 30px;
+}
+
+.city-travel-tips h4 {
+  font-size: 1.3rem;
+  color: #004d4d;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.tip-card {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 10px;
+  border-left: 4px solid #00a896;
+}
+
+.tip-card h5 {
+  color: #004d4d;
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.tip-card p {
+  color: #5a6d6d;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.city-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.book-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #00a896, #008577);
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.book-btn:hover {
+  background: linear-gradient(135deg, #008577, #00695c);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 168, 150, 0.3);
+}
+/* Slider Section */
+.other-cities-section {
+  margin: 60px 0 40px;
+}
+
+.other-cities-section h3 {
+  font-size: 1.8rem;
+  color: #003f3f;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.slider-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 30px 0;
+}
+
+.slider-track {
+  flex: 1;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.slider-inner {
+  display: flex;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.other-city-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  flex: 0 0 calc(33.333% - 14px);
+  max-width: calc(33.333% - 14px);
+  animation: slideIn 0.3s ease forwards;
+}
+
+.other-city-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.other-city-image {
+  height: 150px;
+  overflow: hidden;
+}
+
+.other-city-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.other-city-card:hover .other-city-image img {
+  transform: scale(1.1);
+}
+
+.other-city-info {
+  padding: 15px;
+  text-align: center;
+}
+
+.other-city-info h4 {
+  color: #004d4d;
+  margin-bottom: 5px;
+  font-size: 1.1rem;
+}
+
+.other-city-info p {
+  color: #5a6d6d;
+  font-size: 0.9rem;
+}
+
+.slider-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.slider-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  background: #e1e5e5;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0;
+  padding: 0;
+}
+
+.slider-dot.active {
+  background: #00a896;
+  transform: scale(1.2);
+}
+
+.slider-dot:hover {
+  background: #00a896;
+}
+
+/* Font Awesome Icons */
+.header-icon {
+  color: #056458;
+  margin-right: 10px;
+  font-size: 1.3rem;
+}
+
+.subtitle-icon {
+  color: #47e7e7;
+  margin-right: 8px;
+  font-size: 1.1rem;
+}
+
+.overlay-icon {
+  color: white;
+  margin-right: 8px;
+  opacity: 0.9;
+}
+
+.calendar-icon {
+  color: #056458;
+  font-size: 1.8rem;
+}
+
+.trophy-icon {
+  color: #47e7e7;
+  font-size: 1.8rem;
+}
+
+.city-name-icon {
+  color: #056458;
+  margin-right: 10px;
+  font-size: 1.3rem;
+}
+
+.city-title-icon {
+  color: #47e7e7;
+  margin-right: 8px;
+  font-size: 1.2rem;
+}
+
+.description-icon {
+  color: #056458;
+  margin-right: 8px;
+  font-size: 1.1rem;
+}
+
+.highlights-icon {
+  color: #47e7e7;
+  margin-right: 8px;
+  font-size: 1.2rem;
+}
+
+.pin-icon {
+  color: #056458;
+  font-size: 1.1rem;
+  margin-right: 5px;
+}
+
+.tips-icon {
+  color: #056458;
+  margin-right: 8px;
+  font-size: 1.2rem;
+}
+
+.transport-icon, .food-icon, .hotel-icon, .culture-icon {
+  color: #47e7e7;
+  margin-right: 6px;
+  font-size: 1rem;
+}
+
+.book-icon {
+  margin-right: 8px;
+  font-size: 1.1rem;
+}
+
+.other-cities-icon {
+  color: #056458;
+  margin-right: 10px;
+  font-size: 1.3rem;
+}
+
+.card-icons {
+  color: #056458;
+  margin-right: 6px;
+  font-size: 0.9rem;
+}
+
+.card-sub-icon {
+  color: #47e7e7;
+  margin-right: 5px;
+  font-size: 0.8rem;
+}
+
+.slider-btn {
+  background: linear-gradient(135deg, #056458, #47e7e7);
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1.2rem;
+}
+
+.slider-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 15px rgba(5, 100, 88, 0.4);
+}
+
+.dot-icon {
+  color: #ddd;
+  font-size: 10px;
+  transition: all 0.3s ease;
+}
+
+.slider-dot.active .dot-icon {
+  color: #056458;
+  font-size: 12px;
+}
+
+/* Animations */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .city-details-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .other-city-card {
+    flex: 0 0 calc(50% - 10px);
+    max-width: calc(50% - 10px);
+  }
+  
+  .tips-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .cities-header h1 {
+    font-size: 2rem;
+  }
+  
+  .city-image-wrapper {
+    height: 300px;
+  }
+  
+  .city-actions {
+    flex-direction: column;
+  }
+  
+  .other-city-card {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  
+  .slider-btn {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+  
+  .header-icon,
+  .other-cities-icon {
+    font-size: 1.1rem;
+  }
+  
+  .calendar-icon,
+  .trophy-icon {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .pakistani-cities-container {
+    padding: 20px 15px;
+  }
+  
+  .cities-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .city-name {
+    font-size: 1.7rem;
+  }
+  
+  .city-quick-info {
+    grid-template-columns: 1fr;
+  }
+}

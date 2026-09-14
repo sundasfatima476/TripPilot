@@ -1,0 +1,708 @@
+/* wallet.css */
+.wallet-body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #056458 0%, #47e7e7 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.wallet-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header Styles */
+.wallet-header {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.wallet-header-content h1 {
+  color: white;
+  font-size: 2.5rem;
+  margin: 0 0 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.wallet-header-content h1 i {
+  font-size: 2.5rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.wallet-header-content p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.1rem;
+  margin: 0;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.wallet-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.wallet-action-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.wallet-action-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Summary Cards */
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.summary-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.easyPaisa-card {
+  border-left: 5px solid #056458;
+}
+
+.jazzCash-card {
+  border-left: 5px solid #056458;
+}
+
+.total-card {
+  border-left: 5px solid #2c3e50;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+}
+
+.Card-Icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: #056458
+}
+
+
+.total-card .Card-Icon {
+  background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+  box-shadow: 0 5px 15px rgba(44, 62, 80, 0.3);
+}
+
+.card-details {
+  flex: 1;
+}
+
+.card-details h3 {
+  margin: 0 0 10px 0;
+  color: #2c3e50;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.card-amount {
+  font-size: 1.9rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.card-amount.total {
+  font-size: 2rem;
+}
+
+.card-footer {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+}
+
+.transaction-count {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.transaction-count i {
+  color: #056458;
+}
+
+/* Filters Section */
+.filters-section {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 10px;
+}
+
+.filter-tab {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #f1f3f4;
+  color: #5f6368;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.filter-tab i {
+  font-size: 1rem;
+}
+
+.filter-tab:hover {
+  background: #e8eaed;
+}
+
+.filter-tab.active {
+  background: linear-gradient(135deg, #056458 0%, #47e7e7 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(5, 100, 88, 0.3);
+}
+
+.date-filter {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.date-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.date-input label {
+  color: #5f6368;
+  font-weight: 500;
+}
+
+.date-input input {
+  padding: 8px 12px;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.date-input input:focus {
+  border-color: #056458;
+  box-shadow: 0 0 0 2px rgba(5, 100, 88, 0.2);
+}
+
+.clear-filter {
+  padding: 8px 15px;
+  border: 1px solid #dc3545;
+  border-radius: 8px;
+  background: transparent;
+  color: #dc3545;
+  cursor: pointer;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.3s ease;
+}
+
+.clear-filter:hover {
+  background: #dc3545;
+  color: white;
+}
+
+/* Transactions Section */
+.transactions-section {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 25px;
+  margin-bottom: 4px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.transactions-section h2 {
+  color: #2c3e50;
+  margin: 0 0 20px 0;
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.transactions-section h2 i {
+  color: #056458;
+}
+
+.filter-badge {
+  font-size: 1rem;
+  background: linear-gradient(135deg, #056458 0%, #47e7e7 100%);
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  margin-left: 15px;
+}
+
+.table-container {
+  overflow-x: auto;
+  border-radius: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.transactions-table th {
+  background: linear-gradient(135deg, #056458 0%, #0a8b7a 100%);
+  color: white;
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.transactions-table th:first-child {
+  border-radius: 15px 0 0 0;
+}
+
+.transactions-table th:last-child {
+  border-radius: 0 15px 0 0;
+}
+
+.transactions-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eef2f6;
+  color: #2c3e50;
+}
+
+.transactions-table tr:hover td {
+  background: rgba(5, 100, 88, 0.05);
+}
+
+.transaction-id {
+  font-family: monospace;
+  font-weight: 600;
+  color: #056458;
+}
+
+.id-prefix {
+  color: #056458;
+  margin-right: 2px;
+}
+
+.transaction-date {
+  white-space: nowrap;
+}
+
+.transaction-date i {
+  margin-right: 5px;
+  color: #056458;
+}
+
+.payment-method-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.payment-method-badge.easypaisa {
+  background: rgba(5, 100, 88, 0.1);
+  color: #056458;
+}
+
+.payment-method-badge.jazzcash {
+   background: rgba(5, 100, 88, 0.1);
+  color: #056458;
+}
+
+.transaction-description {
+  max-width: 250px;
+}
+
+.transaction-description span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.transaction-description i {
+  color: #056458;
+}
+
+.customer-info {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.customer-info i {
+  color: #056458;
+}
+
+.transaction-amount {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.transaction-amount.easypaisa {
+  color: #056458;
+}
+
+.transaction-amount.jazzcash {
+  color: #056458;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.status-badge.completed {
+  background: rgba(40, 167, 69, 0.1);
+  color: #28a745;
+}
+
+/* Loading, Error, Empty States */
+.loading-state,
+.error-state,
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #5f6368;
+}
+
+.loading-state i,
+.error-state i,
+.empty-state i {
+  font-size: 4rem;
+  margin-bottom: 5px;
+}
+
+.loading-state i {
+  color: #056458;
+}
+
+.error-state i {
+  color: #dc3545;
+}
+
+.empty-state i {
+  color: #47e7e7;
+}
+
+.loading-state p,
+.error-state p,
+.empty-state p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.retry-btn,
+.browse-btn {
+  padding: 2px 10px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #056458 0%, #47e7e7 100%);
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+/* reduce size of map circle in browse button */
+.browse-btn i{
+  font-size: 2rem;
+  height: 50px;
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.retry-btn:hover,
+.browse-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(5, 100, 88, 0.3);
+}
+
+/* Quick Stats */
+.quick-stats {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(5, 100, 88, 0.05) 0%, rgba(71, 231, 231, 0.05) 100%);
+}
+
+.stat-item i {
+  font-size: 2rem;
+  color: #056458;
+}
+
+.stat-details {
+  flex: 1;
+}
+
+.stat-label {
+  display: block;
+  color: #5f6368;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+.stat-value {
+  display: block;
+  color: #2c3e50;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .wallet-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .wallet-header-content h1 {
+    font-size: 2rem;
+  }
+
+  .summary-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .filters-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-tabs {
+    justify-content: center;
+  }
+
+  .date-filter {
+    justify-content: center;
+  }
+
+  .transactions-section h2 {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .filter-badge {
+    margin-left: 0;
+  }
+
+  .quick-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .wallet-header-content h1 {
+    font-size: 1.5rem;
+  }
+
+  .card-amount {
+    font-size: 1.5rem;
+  }
+
+  .filter-tab {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+  }
+
+  .date-input {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .transactions-table {
+    font-size: 0.85rem;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .wallet-body {
+    background: white;
+  }
+
+  .wallet-actions,
+  .filters-section,
+  .quick-stats,
+  .filter-tabs,
+  .date-filter,
+  .clear-filter {
+    display: none;
+  }
+
+  .wallet-header {
+    background: none;
+    border: none;
+    box-shadow: none;
+  }
+
+  .summary-cards {
+    break-inside: avoid;
+  }
+
+  .transactions-section {
+    break-inside: avoid;
+  }
+}
+
+
+
+/* Stripe Card Styles */
+.summary-card.stripe-card {
+  border-left: 5px solid  #056458;
+  border-bottom: 1px solid #ffffff;
+}
+
+.summary-card.stripe-card .Card-Icon {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+
+.summary-card.stripe-card .card-footer {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Payment method badge for Stripe */
+.payment-method-badge.stripe {
+   background: rgba(5, 100, 88, 0.1);
+  color: #056458;
+}
+
+.transaction-amount.stripe {
+  color:  #056458;
+  font-weight: bold;
+}
+
+/* Responsive adjustments for 4 cards */
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 1024px) {
+  .summary-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .summary-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Filter tabs with Stripe */
+.filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filter-tab {
+  padding: 10px 20px;
+  border: none;
+  background: #f0f0f0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.filter-tab.active {
+  background: linear-gradient(135deg, #056458 0%, #47e7e7 100%);
+  color: white;
+}

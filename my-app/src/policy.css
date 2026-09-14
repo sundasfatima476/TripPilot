@@ -1,0 +1,132 @@
+.policy-page {
+  padding: 100px 20px 50px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.policy-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e1e8ed;
+}
+
+.policy-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 3px solid #00a896;
+}
+
+
+
+.last-updated {
+  color: #666;
+  font-size: 1rem;
+  font-style: italic;
+}
+
+.policy-content {
+  line-height: 1.8;
+}
+
+.policy-section {
+  margin-bottom: 40px;
+  padding: 25px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border-left: 5px solid #00a896;
+}
+
+.policy-section h2 {
+  color: #007a6e;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.policy-section h3 {
+  color: #004d4d;
+  font-size: 1.2rem;
+  margin: 20px 0 10px 0;
+  font-weight: 600;
+}
+
+.policy-section p {
+  color: #555;
+  margin-bottom: 15px;
+  font-size: 1.05rem;
+}
+
+.policy-section ul {
+  margin: 15px 0;
+  padding-left: 25px;
+}
+
+.policy-section li {
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.policy-info {
+  background: #e6f5f5;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 30px;
+  text-align: center;
+}
+
+.policy-info h3 {
+  color: #007a6e;
+  margin-bottom: 15px;
+}
+
+.back-home {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 30px;
+  background: linear-gradient(135deg, #056458 0%, #47e7e7 100%);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.back-home:hover {
+  background: #007a6e;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .policy-container {
+    padding: 30px 20px;
+    margin: 20px;
+  }
+  
+  .policy-header h1 {
+    font-size: 2.2rem;
+  }
+  
+  .policy-section {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .policy-page {
+    padding: 80px 15px 30px;
+  }
+  
+  .policy-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .policy-section h2 {
+    font-size: 1.3rem;
+  }
+}
